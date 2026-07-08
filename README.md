@@ -70,7 +70,7 @@ agp start all
 agp status
 
 # 5. Create your first governed agent and connect a client
-agp setup --agent-id my-agent --client claude-desktop
+agp setup --agent-id my-agent --client claude-desktop --write
 ```
 
 The admin console is at `http://localhost:27868` (credentials are printed by `agp init`). Register your MCP servers in the console's tool catalog, grant tools to your agent's behavior profile, and watch every call appear in the Activity feed — allowed, denied, or held for your approval.
